@@ -112,3 +112,39 @@ contact.addEventListener("submit", async (event) => {
     button.textContent = "Send my details";
   }
 });
+
+
+// ---------- Mid-week chat: play the messages one by one ----------
+
+const thread = document.getElementById("thread");
+const steps = [...thread.querySelectorAll("[data-step]")];
+const replay = document.getElementById("chat-replay");
+let timers = [];
+
+function playChat() {
+  timers.forEach(clearTimeout);
+  timers = [];
+  steps.forEach((s) => s.classList.remove("show"));
+  let t = 300;
+  steps.forEach((step) => {
+    if (step.hasAttribute("data-typing")) {
+      // show "..." for a moment, then hide it before the reply lands
+      timers.push(setTimeout(() => step.classList.add("show"), t));
+      t += 1600;
+      timers.push(setTimeout(() => step.classList.remove("show"), t));
+      return;
+    }
+    const delay = step.classList.contains("them") ? 1100 : step.classList.contains("photo") ? 900 : 700;
+    timers.push(setTimeout(() => step.classList.add("show"), t));
+    t += delay;
+  });
+}
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  steps.forEach((s) => { if (!s.hasAttribute("data-typing")) s.classList.add("show"); });
+} else {
+  new IntersectionObserver((entries, obs) => {
+    if (entries[0].isIntersecting) { playChat(); obs.disconnect(); }
+  }, { threshold: 0.4 }).observe(thread);
+}
+replay.addEventListener("click", playChat);

@@ -80,9 +80,10 @@
       <div class="wrap hero-grid">
         <div class="hero-text">
           <p class="reveal">Most tutoring ends when the call does. <strong>Mine doesn't.</strong> You're never stuck on your own between lessons, and your parents never have to guess how you're going.</p>
-          <div class="hero-buttons reveal">
-            <a class="button" href="#book">Book a free lesson</a>
-            <a class="button button-glass" href="#week">See how a week works</a>
+          <div class="try-hint reveal">
+            <p class="try-hint-title">Have a go at a real question</p>
+            <p>It's a Combinations question, the topic of Week 1 in Year 11 Methods. Type your answer, then see how I'd set it out: <span class="hl-blue">what to write</span> on the page, and the <span class="hl-red">coaching</span> behind every line.</p>
+            <p class="try-hint-small">Every worked example in my booklets looks like this.</p>
           </div>
         </div>
 
@@ -156,6 +157,50 @@
             <p>When a school test is coming, we switch to test prep on exactly the topics it covers.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ========== MID-WEEK CHAT (animated phone) ========== -->
+    <section class="chat" id="chat">
+      <div class="wrap chat-grid">
+        <div class="chat-text reveal">
+          <h2>Stuck at 9pm on a Wednesday? Just text me.</h2>
+          <p>This is what the week in between looks like. Snap the question, send it over, and get a proper worked reply, not "we'll go over it next lesson".</p>
+          <p>No waiting a week. No being left on delivered.</p>
+          <button class="button button-glass replay" type="button" id="chat-replay">Replay the chat</button>
+        </div>
+
+        <div class="phone reveal" aria-label="Example text conversation between a student and Berkay">
+          <div class="phone-screen">
+            <div class="island"></div>
+            <div class="chat-head">
+              <span class="back">&#8249;</span>
+              <div class="who">
+                <img src="images/icon-clear.png" alt="">
+                <span>Berkay <span class="chev">&#8250;</span></span>
+              </div>
+            </div>
+            <div class="thread" id="thread">
+              <p class="msg-time" data-step>Wed 9:42 pm</p>
+              <div class="msg me" data-step>sorry it's late, stuck on this one</div>
+              <div class="msg me photo" data-step>
+                <div class="worksheet">
+                  <span class="qn">Q7</span> A committee of 3 is chosen from 5 boys and 4 girls. How many committees have <u>at least one</u> girl?
+                </div>
+              </div>
+              <div class="typing" data-step data-typing><span></span><span></span><span></span></div>
+              <div class="msg them" data-step>All good! Easiest way: count <b>every</b> committee, then take away the ones with <b>no</b> girls.</div>
+              <div class="msg them" data-step>Total: choose 3 from 9<br><span class="m">⁹C₃ = 84</span></div>
+              <div class="msg them" data-step>No girls means all boys: choose 3 from 5<br><span class="m">⁵C₃ = 10</span></div>
+              <div class="msg them" data-step>So <span class="m">84 − 10 = 74</span> committees.</div>
+              <div class="msg them" data-step>Tip: "at least one" is almost always <b>total minus none</b>. Try Q8 the same way and send me your working 👍</div>
+              <div class="msg me" data-step>ohhh that's so much easier</div>
+              <div class="msg me" data-step>thank you!! doing Q8 now, will send it through</div>
+              <p class="msg-read" data-step>Read 9:51 pm</p>
+            </div>
+          </div>
+          <p class="phone-note">Example conversation</p>
+        </div>
       </div>
     </section>
 
