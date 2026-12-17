@@ -111,17 +111,17 @@ a { color: var(--light-orange); }
 /* ---------- The page background: navy gradient, with grain ---------- */
 .bg {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  /* mostly navy, with a gentle diagonal gradient */
-  background: linear-gradient(160deg, #22386A 0%, #172A52 30%, #14213D 60%, #0E1830 100%);
+  /* navy, lit softly from the centre of the screen */
+  background: radial-gradient(ellipse 75% 70% at 50% 50%, #26407A 0%, #1B3062 35%, #14213D 70%, #0E1830 100%);
 }
 /* soft blue light that slowly drifts, so the background feels alive */
 .bg span {
   position: absolute; border-radius: 50%; filter: blur(90px); opacity: .45;
   animation: drift 20s ease-in-out infinite alternate;
 }
-.bg span:nth-child(1) { width: 46vw; height: 46vw; background: #2B4785; top: -18vw; left: -14vw; }
-.bg span:nth-child(2) { width: 40vw; height: 40vw; background: #243C73; bottom: -16vw; right: -12vw; animation-duration: 24s; animation-delay: -8s; }
-.bg span:nth-child(3) { width: 30vw; height: 30vw; background: #1A2D5C; top: 30%; left: 35%; opacity: .5; animation-duration: 28s; animation-delay: -14s; }
+.bg span:nth-child(1) { width: 46vw; height: 46vw; background: #2B4785; top: calc(50% - 23vw); left: 27vw; }
+.bg span:nth-child(2) { width: 40vw; height: 40vw; background: #243C73; top: calc(50% - 10vw); left: 40vw; animation-duration: 24s; animation-delay: -8s; }
+.bg span:nth-child(3) { width: 30vw; height: 30vw; background: #2A4580; top: calc(50% - 25vw); left: 25vw; opacity: .5; animation-duration: 28s; animation-delay: -14s; }
 @keyframes drift {
   0%   { transform: translate(0, 0) scale(1); }
   50%  { transform: translate(4vw, 3vw) scale(1.08); }
@@ -422,8 +422,8 @@ details p { padding-bottom: 8px; animation: open .35s ease; }
 }
 @media (max-width: 700px) {
   /* phones: softer edges so text stays easy to read */
-  .bg { background: linear-gradient(170deg, #22386A 0%, #172A52 40%, #0E1830 100%); }
-  .bg span { width: 90vw !important; height: 90vw !important; opacity: .35; }
+  .bg { background: radial-gradient(ellipse 90% 60% at 50% 50%, #26407A 0%, #1B3062 40%, #14213D 75%, #0E1830 100%); }
+  .bg span { width: 90vw !important; height: 90vw !important; opacity: .35; left: 5vw !important; top: calc(50% - 45vw) !important; }
 }
 
 /* About me: the closing line */
@@ -432,3 +432,9 @@ details p { padding-bottom: 8px; animation: open .35s ease; }
 
 /* About me: stats float on the background, no cards */
 .stats li { background: none; border: 0; padding: 4px 0; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+
+/* About me: line the heading up with the middle of the text */
+.about-grid { align-items: center; }
+@media (min-width: 901px) {
+  .about-grid > div:first-child { margin-bottom: 84px; } /* nudges the heading up a little */
+}
