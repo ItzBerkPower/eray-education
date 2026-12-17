@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eray Education | Online ATAR tutoring for Year 11 and 12</title>
+  <meta name="description" content="Online 1-on-1 tutoring for WA students in Methods, Specialist, Physics, Chemistry and Computer Science. A lesson, a booklet, a mid-week check-in and a parent update every week. First lesson free.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- The background: one gradient for the whole page, with soft moving light and film grain on top -->
+  <div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ========== TOP BAR (turns to frosted glass when you scroll) ========== -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-row">
+      <a href="#main" class="logo"><img src="images/logo-white.png" alt="Eray Education" width="890" height="288"></a>
+      <nav aria-label="Main">
+        <a href="#week">How it works</a>
+        <a href="#booklets">Booklets</a>
+        <a href="#plan">Term plan</a>
+        <a href="#price">Price</a>
+        <a href="#about">About me</a>
+      </nav>
+      <a class="button button-small" href="#book">Book a free lesson</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="wrap">
+        <h1 class="hero-title reveal">
+          <span class="line-big">Tutoring that</span>
+          <span class="line-small">doesn't stop when</span>
+          <span class="line-big">the <span class="mark">lesson ends.</span></span>
+        </h1>
+      </div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="reveal">Most tutoring ends when the call does. <strong>Mine doesn't.</strong> You're never stuck on your own between lessons, and your parents never have to guess how you're going.</p>
+          <div class="hero-buttons reveal">
+            <a class="button" href="#book">Book a free lesson</a>
+            <a class="button button-glass" href="#week">See how a week works</a>
+          </div>
+        </div>
+
+        <div class="glass-frame reveal">
+          <div class="paper" id="example">
+            <p class="question"><strong>Have a go first.</strong> A pizza shop has 11 toppings. How many different 4-topping pizzas can you make?</p>
+
+            <form class="try" id="try" novalidate>
+              <label for="answer">Your answer</label>
+              <div class="try-row">
+                <input id="answer" type="text" inputmode="numeric" autocomplete="off">
+                <button class="button button-navy" type="submit">Check it</button>
+                <button class="text-button" type="button" id="show">Show the working</button>
+              </div>
+            </form>
+            <p class="feedback" id="feedback" role="status"></p>
+
+            <div class="working" id="working">
+              <h2 class="col-head head-write">What to write</h2>
+              <h2 class="col-head head-coach">Coaching notes</h2>
+
+              <p class="write"><span class="ink"><sup>11</sup>C<sub>4</sub></span></p>
+              <p class="coach"><span class="ink">ham then cheese = cheese then ham, so order doesn't matter</span></p>
+
+              <p class="write"><span class="ink">= <span class="frac"><span>11 × 10 × 9 × 8</span><span>4 × 3 × 2 × 1</span></span></span></p>
+              <p class="coach"><span class="ink">4 numbers on top, 4! on the bottom</span></p>
+
+              <p class="write"><span class="ink">= 330</span></p>
+              <p class="coach"><span class="ink">cancel before you multiply</span></p>
+
+              <p class="write"><span class="ink final">You can make 330 pizzas.</span></p>
+              <p class="coach"><span class="ink">worded question? finish with a sentence</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== A WEEK WITH ME ========== -->
+    <section class="week" id="week">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>One lesson a week. Support all week.</h2>
+          <p>Most tutoring is an hour and a goodbye. With me the lesson is where the week starts, not where it ends.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="glass card reveal">
+            <span class="step">1</span>
+            <h3>The lesson</h3>
+            <p>1.5 hours, just you and me on a video call. We go at your pace and follow what your school is up to.</p>
+          </li>
+          <li class="glass card reveal">
+            <span class="step">2</span>
+            <h3>Your booklet</h3>
+            <p>Theory, worked examples, practice questions and a short test on that week's topic, with full answers.</p>
+          </li>
+          <li class="glass card reveal">
+            <span class="step">3</span>
+            <h3>Mid-week check-in</h3>
+            <p>I check how the practice is going and sort out anything you're stuck on before it piles up.</p>
+          </li>
+          <li class="glass card reveal">
+            <span class="step">4</span>
+            <h3>Parents kept in the loop</h3>
+            <p>An update on what we covered and what still needs work, so nobody is guessing before report day.</p>
+          </li>
+          <li class="glass card reveal">
+            <span class="step">5</span>
+            <h3>Ready for test day</h3>
+            <p>When a school test is coming, we switch to test prep on exactly the topics it covers.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== BOOKLETS ========== -->
+    <section class="booklets" id="booklets">
+      <div class="wrap booklets-grid">
+        <div class="pages reveal">
+          <img class="page-front" src="images/booklet-page.jpg" alt="A booklet page with two handwritten worked examples on combinations" width="827" height="1169" loading="lazy">
+          <img class="page-back" src="images/booklet-cover.jpg" alt="Cover of the Year 11 Methods Week 1 booklet, Combinations" width="827" height="1169" loading="lazy">
+        </div>
+        <div class="booklets-text glass glass-light reveal">
+          <p class="eyebrow">The booklets</p>
+          <h2>Booklets that show the working properly</h2>
+          <p>Most answer keys give you the answer. Mine split every worked example in two: exactly what to put on the page, and the thinking behind each line.</p>
+          <p>Each booklet picks up where the last one finished, so topics connect instead of feeling random. At the end there's a practice test, marked the way a WACE marker would.</p>
+          <p class="small">These pages are from Week 1 of Year 11 Methods.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TERM PLAN ========== -->
+    <section class="plan" id="plan">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Term plan</p>
+          <h2>Year 11 Methods, Term 1</h2>
+          <p>This is the plan for the term. If your school does topics in a different order, we follow your school.</p>
+        </div>
+        <ol class="weeks">
+          <li class="reveal">Combinations</li>
+          <li class="reveal">Language of events and sets</li>
+          <li class="reveal">Fundamentals of probability</li>
+          <li class="reveal">Conditional probability and independence</li>
+          <li class="reveal">Lines, then quadratics</li>
+          <li class="reveal">Quadratic relationships</li>
+          <li class="reveal">Inverse proportion</li>
+          <li class="reveal">Powers and polynomials</li>
+          <li class="reveal">Graphs of relations</li>
+          <li class="reveal">Functions, plus a term review test</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PRICE ========== -->
+    <section class="price" id="price">
+      <div class="wrap price-grid">
+        <div class="reveal">
+          <p class="eyebrow">Price</p>
+          <h2>One price for every subject</h2>
+          <p>Your first lesson is free. After that, pay for each lesson or for the whole term. The booklet, check-in and parent updates come with every lesson.</p>
+          <ul class="subjects">
+            <li>Mathematics Methods</li>
+            <li>Mathematics Specialist</li>
+            <li>Physics</li>
+            <li>Chemistry</li>
+            <li>Computer Science</li>
+          </ul>
+        </div>
+        <div class="prices glass reveal">
+          <p><strong>$65</strong> per 1.5-hour lesson</p>
+          <p><strong>$600</strong> for the whole term</p>
+          <a class="button" href="#book">Book a free lesson</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ME ========== -->
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Hi, I'm Berkay</h2>
+          <!-- Put a photo called berkay.jpg in the images folder and it shows up here. -->
+          <img class="portrait" src="images/berkay.jpg" alt="Berkay Topal" onerror="this.remove()">
+        </div>
+        <div class="reveal">
+          <p>I went to Rossmoyne Senior High School, finished with a 99+ ATAR, and now study medicine at Monash University.</p>
+          <p>I've been teaching for a while. At Rossmoyne I tutored younger students in maths every week, and I spent two years teaching kids robotics and coding. I also sat Methods, Specialist, Physics, Chemistry and Computer Science myself, so I know how the WACE course feels from your side of the desk.</p>
+          <ul class="stats">
+            <li><strong>99+</strong> ATAR</li>
+            <li><strong>100+</strong> students tutored</li>
+            <li><strong>5</strong> WACE subjects</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== QUESTIONS ========== -->
+    <section class="questions">
+      <div class="wrap questions-grid">
+        <div class="reveal">
+          <p class="eyebrow">Questions</p>
+          <h2>Common questions</h2>
+        </div>
+        <div class="reveal">
+          <details>
+            <summary>What happens in the free lesson?</summary>
+            <p>Bring a topic you're stuck on and we work through it together. You see how I teach, and I see where you're at. There's no pressure to keep going.</p>
+          </details>
+          <details>
+            <summary>What's the mid-week check-in?</summary>
+            <p>A quick catch-up between lessons. I see how the booklet practice is going and help with anything that's stuck, so problems don't wait a whole week.</p>
+          </details>
+          <details>
+            <summary>Do I have to sign up for a whole term?</summary>
+            <p>No. You can pay lesson by lesson for as long as you like.</p>
+          </details>
+          <details>
+            <summary>Which calculator do you teach with?</summary>
+            <p>Both. The Methods booklets have steps for the ClassPad and the TI-Nspire.</p>
+          </details>
+          <details>
+            <summary>What do I need for online lessons?</summary>
+            <p>A laptop or tablet with a camera, decent internet, and your notes from school.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOK ========== -->
+    <section class="book" id="book">
+      <div class="wrap">
+        <div class="book-card glass reveal">
+          <h2>Book your free lesson</h2>
+          <p>Leave your details and I'll get back to you within a day to set up a time.</p>
+
+          <!-- Sends the details to berkpowerschool@gmail.com through FormSubmit (free, no account). -->
+          <form class="contact" id="contact" action="https://formsubmit.co/berkpowerschool@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New free lesson enquiry (website)">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="field">
+              <label for="c-name">Student's name</label>
+              <input id="c-name" name="Student name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="c-parent">Parent's name <span class="optional">(optional)</span></label>
+              <input id="c-parent" name="Parent name" type="text">
+            </div>
+            <div class="field">
+              <label for="c-phone">Phone</label>
+              <input id="c-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="field">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="Email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="c-year">Year</label>
+              <select id="c-year" name="Year" required>
+                <option value="" selected disabled>Choose a year</option>
+                <option>Year 11</option>
+                <option>Year 12</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-subject">Subject</label>
+              <select id="c-subject" name="Subject" required>
+                <option value="" selected disabled>Choose a subject</option>
+                <option>Mathematics Methods</option>
+                <option>Mathematics Specialist</option>
+                <option>Physics</option>
+                <option>Chemistry</option>
+                <option>Computer Science</option>
+                <option>More than one</option>
+              </select>
+            </div>
+            <div class="field field-wide">
+              <label for="c-message">Anything I should know? <span class="optional">(optional)</span></label>
+              <textarea id="c-message" name="Message" rows="4" placeholder="School, topics you're stuck on, times that suit..."></textarea>
+            </div>
+
+            <button class="button field-wide" type="submit">Send my details</button>
+            <p class="form-status field-wide" id="form-status" role="status"></p>
+          </form>
+
+          <p class="or">Rather text or email?</p>
+          <div class="book-buttons">
+            <a class="button button-glass" href="sms:+61470290151">Text 0470 290 151</a>
+            <a class="button button-glass" href="mailto:berkpowerschool@gmail.com?subject=Free%20lesson&body=Name%3A%0AYear%3A%0ASubject%3A%0ATimes%20that%20suit%3A%0A">Email berkpowerschool@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Eray Education</p>
+    <p>Online from Perth and Melbourne</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

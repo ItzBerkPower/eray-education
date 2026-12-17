@@ -1,0 +1,5 @@
+# Files GitHub should ignore
+.DS_Store
+previous-version/
+index-first-version.html
+fonts/oswald-*
