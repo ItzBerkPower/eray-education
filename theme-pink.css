@@ -1,0 +1,45 @@
+/* ==========================================================
+   Navy, white and hot pink theme.
+   Loads after style.css and only swaps colours.
+   To turn it off, remove the theme-pink.css line from index.html.
+   ========================================================== */
+
+:root {
+  --light-orange: #FF3D8B;  /* hot pink: buttons and accents (name kept so style.css picks it up) */
+  --orange: #D61F6E;        /* deeper pink for text on the white pizza card */
+  --pink-soft: #FF8AB8;
+  --blue: #6E8BD6;
+}
+
+/* Background: mostly navy with a gentle diagonal gradient, no bright edges */
+.bg {
+  background: linear-gradient(160deg, #22386A 0%, #172A52 30%, #14213D 60%, #0E1830 100%);
+}
+.bg span:nth-child(1) { background: #2B4785; opacity: .45; }
+.bg span:nth-child(2) { background: #243C73; opacity: .45; }
+.bg span:nth-child(3) { background: #1A2D5C; opacity: .5; }
+@media (max-width: 700px) {
+  .bg { background: linear-gradient(170deg, #22386A 0%, #172A52 40%, #0E1830 100%); }
+  .bg span { opacity: .35; }
+}
+
+/* Buttons */
+.button { color: #fff; box-shadow: 0 8px 24px rgb(255 61 139 / .3); }
+.button:hover { background: #FF5C9D; border-color: #FF5C9D; box-shadow: 0 14px 32px rgb(255 61 139 / .42); }
+.button-navy { color: #fff; box-shadow: none; }
+.button-navy:hover { background: #24365F; border-color: #24365F; box-shadow: 0 8px 20px rgb(20 33 61 / .25); }
+.button-glass { color: #fff; box-shadow: none; }
+.button-glass:hover { background: rgb(255 255 255 / .16); border-color: rgb(255 255 255 / .45); box-shadow: none; }
+
+/* Headline highlight */
+.hero .mark { background: linear-gradient(90deg, var(--pink-soft), var(--light-orange)); -webkit-background-clip: text; background-clip: text; }
+
+/* Accents */
+.try input:focus { box-shadow: 0 0 0 4px rgb(255 61 139 / .3); }
+.card:hover { border-color: rgb(255 61 139 / .55); }
+.step { color: #fff; box-shadow: 0 0 0 6px rgb(255 61 139 / .2); }
+.timeline::before { background: linear-gradient(90deg, var(--light-orange), var(--blue)); }
+.contact select {
+  background-image: linear-gradient(45deg, transparent 50%, #FF3D8B 50%), linear-gradient(135deg, #FF3D8B 50%, transparent 50%);
+}
+.contact input:focus, .contact select:focus, .contact textarea:focus { box-shadow: 0 0 0 4px rgb(255 61 139 / .22); }
