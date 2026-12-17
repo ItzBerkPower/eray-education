@@ -584,3 +584,7 @@ details p { padding-bottom: 8px; animation: open .35s ease; }
   .hero-rest .hero-grid { align-items: center; }
   .hero-rest .hero-text { padding-top: 0; }
 }
+
+/* Contact form: privacy line */
+.privacy-note { margin: -4px 0 0; text-align: center; max-width: none; font-size: .9rem; color: rgb(214 222 238 / .7); }
+.privacy-note .lock { width: 13px; height: 13px; vertical-align: -1px; margin-right: 4px; color: var(--light-orange); }
